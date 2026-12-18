@@ -8,8 +8,8 @@ import { classifyTicket } from "../../lib/aiClassifier";
 const API_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
 
-// Python ML runs on port 5001
-const AI_API_URL = "http://localhost:5001/api";
+const AI_API_URL =
+  process.env.NEXT_PUBLIC_AI_API_URL || "http://localhost:5001/api";
 
 function formatTicket(item) {
   return {
