@@ -11,6 +11,10 @@ import {
   RefreshCw,
 } from "lucide-react";
 
+const API_URL =
+  process.env.NEXT_PUBLIC_API_URL ||
+  "http://localhost:5000/api";
+
 export default function AgentsPage() {
   const [agents, setAgents] = useState([]);
   const [search, setSearch] = useState("");
@@ -23,7 +27,7 @@ export default function AgentsPage() {
       setError("");
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/agents/performance"
+        `${API_URL}/agents/performance`
       );
 
       if (!response.ok) {
@@ -44,17 +48,17 @@ export default function AgentsPage() {
   }, []);
 
   const totalTickets = agents.reduce(
-    (sum, agent) => sum + agent.tickets,
+    (sum, agent) => sum + (agent.tickets || 0),
     0
   );
 
   const totalResolved = agents.reduce(
-    (sum, agent) => sum + agent.resolved,
+    (sum, agent) => sum + (agent.resolved || 0),
     0
   );
 
   const totalOpen = agents.reduce(
-    (sum, agent) => sum + agent.open,
+    (sum, agent) => sum + (agent.open || 0),
     0
   );
 
