@@ -1,36 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# SupportIQ – AI Customer Support Platform
 
-## Getting Started
+An intelligent customer support platform that uses Machine Learning to automatically classify support tickets, manage customer queries, track SLA performance, and monitor agent productivity.
 
-First, run the development server:
+## 🚀 Live Demo
+
+- **Frontend:** https://support-iq-alpha.vercel.app
+- **Backend:** https://supportiq-lv9q.onrender.com
+
+## ✨ Features
+
+- **AI Ticket Classification:** Automatically detects ticket categories using Python Machine Learning.
+- **AI-Powered Ticket Routing:** Helps assign support tickets to agents.
+- **Ticket Management:** Create, view, and manage customer support tickets.
+- **SLA Tracking:** Monitor ticket status and resolution performance.
+- **Agent Performance Dashboard:** Track agent productivity and ticket resolution.
+- **Customer History:** View customer support history.
+- **Customer Satisfaction:** Collect and analyze customer feedback.
+- **Analytics Dashboard:** View support statistics and performance.
+- **AI Assistant:** Provides assistance for customer support queries.
+- **Settings:** Manage application preferences.
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+**Backend**
+- Node.js
+- Express.js
+- REST API
+
+**Database**
+- MongoDB Atlas
+- Mongoose
+
+**Machine Learning**
+- Python
+- Machine Learning Ticket Classification
+
+**Deployment**
+- Vercel – Frontend
+- Render – Backend
+- MongoDB Atlas – Database
+
+## 🤖 AI Ticket Classification
+
+SupportIQ uses Python Machine Learning to analyze customer ticket descriptions and automatically predict the ticket category.
+
+Example:
+
+- Input: Payment not working
+- Predicted Category: Payment
+- Confidence: 91.39%
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/pugalbyte/SupportIQ.git
+cd SupportIQ
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 3. Run Frontend
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 4. Backend Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+cd backend
+npm install
+```
 
-## Learn More
+Configure your backend environment variables in a `.env` file:
 
-To learn more about Next.js, take a look at the following resources:
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Start the backend:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+node server.js
+```
 
-## Deploy on Vercel
+Keep your database credentials private. Never upload `.env` files to GitHub.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🌐 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Frontend deployed using Vercel.
+- Backend deployed using Render.
+- Database hosted on MongoDB Atlas.
+
+## 🎯 Project Objective
+
+To develop a smart customer support platform that improves ticket management, automates ticket classification, tracks service-level agreements, and provides useful insights into agent performance and customer satisfaction.
+
+## 👨‍💻 Developer
+
+**Pugalesh.P**
+
+B.Tech – Information Technology
+
+GitHub: https://github.com/pugalbyte
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
